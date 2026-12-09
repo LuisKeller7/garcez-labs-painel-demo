@@ -1,0 +1,17 @@
+node_modules/
+.next/
+.env
+.env.local
+.env*.local
+.vercel
+.DS_Store
+supabase/.temp/
+/out/
+/build
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+*.pem
+
+# skills do Claude instaladas localmente (HyperFrames)
+.claude/skills/
